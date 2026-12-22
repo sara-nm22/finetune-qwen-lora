@@ -1,0 +1,12 @@
+# Poids des modèles : trop lourds pour Git (le modèle fusionné fait ~3 Go)
+adaptateur/
+modele_fusionne/
+checkpoints/
+sortie/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
